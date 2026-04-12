@@ -1,0 +1,188 @@
+/**
+ * CSS Animations for UrbanMesh Digital Twin
+ * GPU-accelerated animations using transform and opacity
+ */
+
+/* Pulse animation for warning bins - DISABLED (too distracting) */
+@keyframes pulse-slow {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+}
+
+.pulse-slow {
+  /* Animation disabled - static display */
+  opacity: 0.85;
+}
+
+/* Pulse animation for critical/overflow bins - VERY SUBTLE */
+@keyframes pulse-fast {
+  0%, 100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.pulse-fast {
+  animation: pulse-fast 3s ease-in-out infinite;
+  will-change: opacity;
+}
+
+/* Ripple animation for prediction halos (2s cycle) */
+@keyframes ripple {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.3);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+.ripple {
+  animation: ripple 2s ease-out infinite;
+  will-change: transform, opacity;
+}
+/* Glow animation for emergency vehicle routes (1.5s cycle) */
+@keyframes glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 2px #1E88E5);
+  }
+  50% {
+    filter: drop-shadow(0 0 8px #1E88E5);
+  }
+}
+
+.glow {
+  animation: glow 1.5s ease-in-out infinite;
+  will-change: filter;
+}
+
+/* Event Zone Animations */
+
+/* Expand animation on mount - feels like event arriving */
+@keyframes eventExpand {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.event-zone-expand {
+  animation: eventExpand 0.8s ease-out;
+  will-change: transform, opacity;
+}
+
+/* Fade animation when event nearing end (progress > 0.8) */
+@keyframes eventFade {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.event-zone-fade {
+  animation: eventFade 1.5s ease-in-out infinite;
+  will-change: opacity;
+}
+
+/* Rotating animation for outer ring - DISABLED (too distracting) */
+@keyframes rotateDash {
+  0%, 100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.event-zone-rotate {
+  /* Animation disabled - static dashed circle */
+  opacity: 0.5;
+}
+
+/* Breathing animation for zone pulsing */
+@keyframes eventBreathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.18;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.25;
+  }
+}
+
+.event-zone-breathe {
+  animation: eventBreathe 3s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Rain overlay flicker animation - subtle atmospheric effect */
+@keyframes rainFlicker {
+  0%, 100% {
+    opacity: 0.08;
+  }
+  25% {
+    opacity: 0.06;
+  }
+  50% {
+    opacity: 0.10;
+  }
+  75% {
+    opacity: 0.07;
+  }
+}
+
+.rain-flicker {
+  animation: rainFlicker 4s ease-in-out infinite;
+  will-change: opacity;
+}
+
+/* Road closure pulse animation - urgent warning effect */
+@keyframes closurePulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+.closure-pulse {
+  animation: closurePulse 1.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Crowd marker animations - gentle pulsing to show people movement */
+.crowd-marker {
+  animation: crowdPulse 2s ease-in-out infinite;
+}
+
+@keyframes crowdPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.3);
+    opacity: 1;
+  }
+}

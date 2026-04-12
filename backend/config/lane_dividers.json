@@ -1,0 +1,34 @@
+{
+  "ROAD_STN_BUS": {
+    "polyline": [
+      [100, 240],
+      [300, 240],
+      [500, 240]
+    ],
+    "direction_vector": [1.0, 0.0]
+  },
+  "ROAD_BUS_MKT": {
+    "polyline": [
+      [120, 220],
+      [320, 220],
+      [520, 220]
+    ],
+    "direction_vector": [1.0, 0.0]
+  },
+  "ROAD_MKT_RES": {
+    "polyline": [
+      [140, 260],
+      [340, 260],
+      [540, 260]
+    ],
+    "direction_vector": [1.0, 0.0]
+  },
+  "ROAD_RES_COM": {
+    "polyline": [
+      [110, 230],
+      [310, 230],
+      [510, 230]
+    ],
+    "direction_vector": [1.0, 0.0]
+  }
+}

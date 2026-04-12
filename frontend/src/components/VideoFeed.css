@@ -1,0 +1,65 @@
+.video-feed {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 320px;
+  background: rgba(0, 0, 0, 0.85);
+  border: 2px solid #7B1FA2;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.video-feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #7B1FA2;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.video-feed-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.video-feed-fps {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.video-feed-frame {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #000;
+}
+
+.video-feed-loading,
+.video-feed-error {
+  padding: 40px 20px;
+  text-align: center;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.video-feed-error {
+  color: #ff6b6b;
+}
+
+.video-feed-footer {
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #aaa;
+  font-size: 11px;
+  text-align: right;
+  font-family: 'Courier New', monospace;
+}

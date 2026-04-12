@@ -1,0 +1,22 @@
+{
+  "ROAD_STN_BUS": {
+    "position": [300, 280],
+    "bbox": [290, 270, 310, 290],
+    "default_state": "red"
+  },
+  "ROAD_BUS_MKT": {
+    "position": [280, 260],
+    "bbox": [270, 250, 290, 270],
+    "default_state": "red"
+  },
+  "ROAD_MKT_RES": {
+    "position": [320, 300],
+    "bbox": [310, 290, 330, 310],
+    "default_state": "red"
+  },
+  "ROAD_RES_COM": {
+    "position": [290, 270],
+    "bbox": [280, 260, 300, 280],
+    "default_state": "red"
+  }
+}
