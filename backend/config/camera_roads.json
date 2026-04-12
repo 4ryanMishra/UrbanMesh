@@ -1,0 +1,8 @@
+{
+  "camera_roads": [
+    "ROAD_STN_BUS",
+    "ROAD_BUS_MKT",
+    "ROAD_MKT_RES",
+    "ROAD_RES_COM"
+  ]
+}
